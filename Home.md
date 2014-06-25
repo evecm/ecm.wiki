@@ -4,4 +4,6 @@ ECM's original developer has retired, but the project has found new life.  Thing
 
 I welcome any and all comments at ecm@ggrog.com, "Grog Maken" in game, or on irc.epiknet.org #ecm.
 
+I prefer bug reports and feature requests to be submitted as [a new issue](https://github.com/evecm/ecm/issues/new).
+
 
