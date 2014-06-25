@@ -1,0 +1,1 @@
+![ECM Logo](https://github.com/evecm/ecm/wiki/logo.png)
