@@ -7,7 +7,7 @@ You can download dumps from the following links or copy the link directly on the
 
 * **MYSQL**:  http://www.ggrog.com/hyperion.my.sql.bz2
 * **SQLite**: http://www.ggrog.com/hyperion.sqlite.db.bz2
-* **PostgreSQL**: *not available*
+* **PostgreSQL**: http://www.ggrog.com/hyperion.pg.sql.bz2
 * **Database agnostic .json format**: http://www.ggrog.com/hyperion.json.bz2
 
 The JSON format works with all DB systems, but it takes *much* longer to import and does not automatically clean out the old data.  If you want to manually clear the old data, delete all the rows in the eve_ tables.
