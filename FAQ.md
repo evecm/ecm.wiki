@@ -13,7 +13,8 @@ Corporation executives will love the simplicity of managing a vast userbase, but
 See the [[Installation Instructions]] for a step-by-step guide.
 
 ### Does ECM run on Windows?
-The short answer: maybe. We recommend that you use ECM with Linux as installation and configuration is a lot easier. That being said, at least the 2.0 release has been successfully deployed on a Windows installation.
+The short answer: mayby. We recommend that you use ECM with Linux as installation and configuration is a lot easier. That being said, at least the 2.0 release has been successfully deployed on a Windows installation.
+The issue is getting the reverse proxy working on IIS. If you use Apache as Webserver there will be no much issues and you can stick mostly to the current [[Installation Instructions]]. Some dependencies are not directly available for Windows, but you can compile them for yourself or Search for binary in your preferred Search Engine.
 
 ### Do I need a web server to run ECM?
 Not necessarily. Django can act as a web server in debug mode. You can set your ECM instance to debug in settings.ini which is located in your instance folder. This might come in handy if you plan on running ECM just on your desktop. By default static data is supposed to be served by a web server though. 
