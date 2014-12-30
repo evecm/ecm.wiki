@@ -66,7 +66,7 @@ Answer the questions as follows:
 * root for db user
 * password as set above/before
 * yoursite.com for ext host name
-* A valid email address (ideally @yoursite.com) for the email addresses
+* A **valid** email address (ideally @yoursite.com) for the email addresses
 ** TDB Email server setup necessary?
 
 ### Initialize the instance
