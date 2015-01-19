@@ -6,7 +6,7 @@ Install a web server, only if starting from scratch
 
 `yum install httpd`
 
-Open port 80 to the outside world (not available on all centos installs)
+Open port 80 to the outside world (not available on all centos installs, if these fail, ignore)
 
 `firewall-cmd --add-service=http --permanent`
 
@@ -21,7 +21,7 @@ Install Apache2 python module
 ### Database
 `yum install mariadb-server-5.5.37`
 
-`yum install mariadb-5.5.27`
+`yum install mariadb-5.5.37`
 
 `yum install mariadb-devel-5.5.37`
 
