@@ -3,11 +3,8 @@ ECM requires the data found in the EVE Static Data Export (SDE).  Dumps of this 
 
 The format that CCP distributes the data isn't ideal; we need full SQL dumps of the data.
 
-You can download dumps from the following links or copy the link directly on the ecm-admin load command line:
+You can download dumps from my site, make sure to download the correct version:
 
-* **MYSQL**:  http://www.ggrog.com/hyperion.my.sql.bz2
-* **SQLite**: http://www.ggrog.com/hyperion.sqlite.db.bz2
-* **PostgreSQL**: http://www.ggrog.com/hyperion.pg.sql.bz2
-* **Database agnostic .json format**: http://www.ggrog.com/hyperion.json.bz2
+http://www.ggrog.com/
 
 The JSON format works with all DB systems, but it takes *much* longer to import and does not automatically clean out the old data.  If you want to manually clear the old data, delete all the rows in the eve_ tables.
