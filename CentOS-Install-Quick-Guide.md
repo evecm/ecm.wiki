@@ -68,7 +68,7 @@ Answer the questions as follows:
 ### Initialize the instance
 `ecm-admin init /var/www/your-site-name` *ignore the "FATAL ERROR"*
 
-`ecm-admin load /var/www/your-site-name http://www.ggrog.com/hyperion.my.sql.bz2`
+`ecm-admin load -f /var/www/your-site-name`
 
 ### Permissions
 `chown -R apache /var/www/your-site-name`
