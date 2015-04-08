@@ -19,11 +19,9 @@ Install Apache2 python module
 `yum install mod_wsgi`
 
 ### Database
-`yum install mariadb-server-5.5.37`
+`yum install mariadb-server`
 
-`yum install mariadb-5.5.37`
-
-`yum install mariadb-devel-5.5.37`
+`yum install mariadb-devel`
 
 `systemctl enable mariadb.service`
 
@@ -46,8 +44,6 @@ Python should be in base CentOS, no need to install it
 
 ### Main ECM install command: (puts it in /lib/python2.7/site-packages/ecm)
 FYI if pip fails, the log is in ~/.pip/pip.log
-
-`pip install django==1.5.7`
 
 `pip install ecm`
 
