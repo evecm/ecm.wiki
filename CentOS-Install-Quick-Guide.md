@@ -2,9 +2,14 @@
 This assumes for the most part a new bare image, written for CentOS-7.0-1406.  Please [[contact me|Home]] if there's issues.
 
 ***
+Start with enabling EPEL to get supported packages for some dependencies
+
+`yum install epel-release`
+
+### Web server
 Install a web server, only if starting from scratch
 
-`yum install httpd`
+`yum install httpd mod_wsgi`
 
 Open port 80 to the outside world (not available on all centos installs, if these fail, ignore)
 
@@ -16,12 +21,8 @@ Open port 80 to the outside world (not available on all centos installs, if thes
 
 Install Apache2 python module
 
-`yum install mod_wsgi`
-
 ### Database
-`yum install mariadb-server`
-
-`yum install mariadb-devel`
+`yum install mariadb-server` 
 
 `systemctl enable mariadb.service`
 
@@ -30,24 +31,14 @@ Install Apache2 python module
 `mysql_secure_installation` Set your db password here!  The password is saved in plain text, "ecm" is a fine choice for a dedicated server.  Security is done with access controls.  Defaults are OK for the rest of the options.
 
 ### Django/python libs/support
-Python should be in base CentOS, no need to install it
+You need this packages to be able to install ecm and use MySQL
 
-`yum install gcc`
-
-`yum install python-devel`
-
-`yum install freetype-devel`
-
-`easy_install pip`
-
-`pip install MySQL-python`
+`yum install python-pip MySQL-python`
 
 ### Main ECM install command: (puts it in /lib/python2.7/site-packages/ecm)
 FYI if pip fails, the log is in ~/.pip/pip.log
 
-`pip install ecm`
-
-`pip install django-appconf`
+`pip install ecm django-appconf`
 
 ### Create a new database "ecm"
 `echo create database ecm | mysql -u root -p`
