@@ -4,9 +4,15 @@ There's a fork of django-phpbb with necessary changes here: https://github.com/e
 
 `pip install git+https://github.com/evecm/django-phpbb.git`
 
-vi your instance settings.py:
+vi your instance settings.py and add:
 
-`PHPBB_TABLE_PREFIX='phpbb_'`
+```
+PHPBB_TABLE_PREFIX='phpbb_'
+AUTHENTICATION_BACKENDS = (
+    'phpbb.backends.PhpbbBackend',
+    'django.contrib.auth.backends.ModelBackend',
+)
+```
 
 NOTE: Phpbb and ECM must use the SAME DATABASE.
 
