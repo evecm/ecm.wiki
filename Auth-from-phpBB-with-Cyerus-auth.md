@@ -1,21 +1,22 @@
-This is a *work in progress*.  Requested by @vanderheyde.
+This is a way to let users log into your ECM instance with their phpBB with Cyerus's EVE API mod credentials.
 
 There's a fork of django-phpbb with necessary changes here: https://github.com/evecm/django-phpbb
+Install it on your machine:
 
-`pip install git+https://github.com/evecm/django-phpbb.git`
+`pip install -e git+https://github.com/evecm/django-phpbb.git`
 
-vi your instance settings.py and add:
+Edit your instance settings.py and add:
 
 ```
-PHPBB_TABLE_PREFIX='phpbb_'
+PHPBB_TABLE_PREFIX='phpbb_' # < change if needed
 AUTHENTICATION_BACKENDS = (
     'phpbb.backends.PhpbbBackend',
     'django.contrib.auth.backends.ModelBackend',
 )
 ```
 
-NOTE: Phpbb and ECM must use the SAME DATABASE.
+**NOTE: Phpbb and ECM must use the SAME DATABASE.**
 
-Follow directions at https://github.com/evecm/django-phpbb#adding-phpbb3-authentication-backend to add this to your ECM settings.py.
+The default PhpBB API keys don't have enough information for ECM.  In the phpBB/eve admin control panel, select AccessMask (very bottom option) and add under Private Information "yes" for Character Sheet and Character Info.
 
-Next steps?
+Users can now login to ECM with their exact, case sensitive, phpBB login name/password.  Their API key is copied over to ECM and their char information will be kept up to date.
