@@ -19,7 +19,6 @@ Open port 80 to the outside world (not available on all centos installs, if thes
 
 `systemctl enable httpd`
 
-Install Apache2 python module
 
 ### Database
 `yum install mariadb-server` 
