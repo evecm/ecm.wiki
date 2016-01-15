@@ -13,7 +13,7 @@ Install a web server, only if starting from scratch
 
 Open port 80 to the outside world (not available on all centos installs, if these fail, ignore)
 
-'systemctl start firewalld' (check if the service is started or start if it isn't)
+`systemctl start firewalld` (check if the service is started or start if it isn't)
 
 `firewall-cmd --add-service=http --permanent`
 
@@ -33,8 +33,8 @@ Open port 80 to the outside world (not available on all centos installs, if thes
 
 ### Install pre-requisites
 
-'yum groupinstall 'Development Tools'
-'yum install -y libjpeg-devel zlib-devel python-devel'
+`yum groupinstall 'Development Tools`
+`yum install -y libjpeg-devel zlib-devel python-devel`
 
 ### Django/python libs/support
 You need these packages to be able to install ecm and use MySQL
@@ -43,7 +43,7 @@ You need these packages to be able to install ecm and use MySQL
 
 ### Main ECM install command: (puts it in /lib/python2.7/site-packages/ecm)
 FYI if pip fails, the log is in ~/.pip/pip.log
-'pip install django-appconf'
+`pip install django-appconf`
 
 We will install ecm straight from GitHub.
 `pip install https://github.com/evecm/ecm/archive/master.zip`
