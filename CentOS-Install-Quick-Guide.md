@@ -79,6 +79,10 @@ Answer the questions as follows:
 
 `systemctl restart httpd`
 
+### Disable SELinux
+Edit `/etc/selinux/config`
+Set `SELINUX=disabled`
+
 ### First site visit
 * Insure your-site-name.com DNS name record is setup properly
 * Go to your-site-name.com
