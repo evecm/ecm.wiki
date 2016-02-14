@@ -81,7 +81,10 @@ Answer the questions as follows:
 
 ### Disable SELinux
 Edit `/etc/selinux/config`
+
 Set `SELINUX=disabled`
+
+Finally, `reboot` to apply the changed configuration
 
 ### First site visit
 * Insure your-site-name.com DNS name record is setup properly
