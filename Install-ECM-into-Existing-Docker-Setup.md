@@ -1,4 +1,4 @@
-To install ECM into an existing Docker web server, there is a container availaber on Docker Hub.  You can find it at: https://hub.docker.com/r/gtremlor/ecm/
+To install ECM into an existing Docker web server, there is a container available on Docker Hub.  You can find it at: https://hub.docker.com/r/gtremlor/ecm/
 
 All instructions are included in the repository to get it up and running.  Please note, this container assumes three things:
 
